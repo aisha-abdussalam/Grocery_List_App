@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>GROCERY LIST APPLICATION</h1>
+    <input type="text" placeholder="Enter your item" id="grocery">
+    <input type="text" placeholder="Enter your price" id="price">
+    <input type="text" placeholder="Enter your quantity" id="quantity">
+    <input type="text" placeholder="Enter your image" id="image">
+
+    <button onclick="addGrocery()" onkeydown="enterGrocery()">Add item</button>
+    <button onclick="deleteAllGroceries()">Delete All</button>
+    <button onclick="reset()">Reset</button>
+
+    <div>
+        <input type="text" placeholder="Search" id="searchItem">
+        <button onclick="searchGrocery()">Search</button>
+    </div>
+
+    <select name="" id="filteredPrice">
+        <option value="below2000">Below 2000</option>
+        <option value="2000-5000">2000 - 5000</option>
+        <option value="above5000">Above 5000</option>
+    </select>
+    <button onclick="filterGroceryPrice()">Filter</button>
+
+    <div id="myScreen"></div>
+
+
+
+    <script src="../scripts/index.js"></script>
+</body>
+
+</html>
